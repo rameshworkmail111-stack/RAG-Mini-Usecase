@@ -1,0 +1,756 @@
+[
+    {
+        "qid": "DIRECT-01",
+        "question": "How many casual leave days does an employee receive annually?",
+        "reference_answer": "12 casual leave days per calendar year.",
+        "source_ids": [
+            "SYN-01"
+        ],
+        "source_sections": [
+            "SYN-01::LEAVE ENTITLEMENTS"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-02",
+        "question": "How many earned leave days can be carried forward?",
+        "reference_answer": "A maximum of 10 unused earned leave days.",
+        "source_ids": [
+            "SYN-01"
+        ],
+        "source_sections": [
+            "SYN-01::LEAVE ENTITLEMENTS"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-03",
+        "question": "How far in advance must planned leave be requested?",
+        "reference_answer": "At least 3 working days in advance.",
+        "source_ids": [
+            "SYN-01"
+        ],
+        "source_sections": [
+            "SYN-01::APPLICATION PROCEDURES"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-04",
+        "question": "Is workplace harassment and bullying permitted?",
+        "reference_answer": "No. Workplace harassment and bullying are prohibited.",
+        "source_ids": [
+            "SYN-02"
+        ],
+        "source_sections": [
+            "SYN-02::PROFESSIONAL BEHAVIOUR"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-05",
+        "question": "What is the gift value limit requiring written approval?",
+        "reference_answer": "Gifts worth more than ₹5,000 require written approval.",
+        "source_ids": [
+            "SYN-02"
+        ],
+        "source_sections": [
+            "SYN-02::ETHICAL RESPONSIBILITIES"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-06",
+        "question": "Within how many working days should HR acknowledge formal complaints?",
+        "reference_answer": "Within 2 working days.",
+        "source_ids": [
+            "SYN-02"
+        ],
+        "source_sections": [
+            "SYN-02::INVESTIGATION PROCEDURE"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-07",
+        "question": "How many formal performance reviews are conducted annually?",
+        "reference_answer": "Two formal performance reviews annually.",
+        "source_ids": [
+            "SYN-03"
+        ],
+        "source_sections": [
+            "SYN-03::PERFORMANCE EVALUATION"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-08",
+        "question": "What rating is assigned to a performance score of 90–100%?",
+        "reference_answer": "Outstanding performance.",
+        "source_ids": [
+            "SYN-03"
+        ],
+        "source_sections": [
+            "SYN-03::PERFORMANCE RATINGS"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-09",
+        "question": "What is the standard duration of a Performance Improvement Plan?",
+        "reference_answer": "60 calendar days.",
+        "source_ids": [
+            "SYN-03"
+        ],
+        "source_sections": [
+            "SYN-03::PERFORMANCE IMPROVEMENT"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-10",
+        "question": "What are the standard office working hours?",
+        "reference_answer": "9:00 AM to 6:00 PM.",
+        "source_ids": [
+            "SYN-04"
+        ],
+        "source_sections": [
+            "SYN-04::WORKING HOURS"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-11",
+        "question": "Within how many working days must attendance corrections be requested?",
+        "reference_answer": "Within 3 working days.",
+        "source_ids": [
+            "SYN-04"
+        ],
+        "source_sections": [
+            "SYN-04::ATTENDANCE RECORDING"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-12",
+        "question": "What happens after three late arrivals within one month?",
+        "reference_answer": "A discussion with the manager is required.",
+        "source_ids": [
+            "SYN-04"
+        ],
+        "source_sections": [
+            "SYN-04::LATE ARRIVAL AND ABSENCE"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-13",
+        "question": "What is the minimum password length?",
+        "reference_answer": "At least 12 characters.",
+        "source_ids": [
+            "SYN-05"
+        ],
+        "source_sections": [
+            "SYN-05::PASSWORD SECURITY"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-14",
+        "question": "How many previous passwords must employees avoid reusing?",
+        "reference_answer": "The previous 5 passwords.",
+        "source_ids": [
+            "SYN-05"
+        ],
+        "source_sections": [
+            "SYN-05::PASSWORD SECURITY"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-15",
+        "question": "What are the four company information classification categories?",
+        "reference_answer": "Public, Internal, Confidential and Restricted.",
+        "source_ids": [
+            "SYN-05"
+        ],
+        "source_sections": [
+            "SYN-05::INFORMATION CLASSIFICATION"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-16",
+        "question": "Who must approve temporary access to restricted information?",
+        "reference_answer": "The Information Security Manager must provide written approval.",
+        "source_ids": [
+            "SYN-05"
+        ],
+        "source_sections": [
+            "SYN-05::ACCESS AND MONITORING"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-17",
+        "question": "How frequently must critical business data be backed up?",
+        "reference_answer": "Daily.",
+        "source_ids": [
+            "SYN-06"
+        ],
+        "source_sections": [
+            "SYN-06::BACKUP REQUIREMENTS"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-18",
+        "question": "What is the target recovery time for critical systems?",
+        "reference_answer": "4 hours.",
+        "source_ids": [
+            "SYN-06"
+        ],
+        "source_sections": [
+            "SYN-06::RECOVERY PROCEDURES"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-19",
+        "question": "How frequently must backup restoration tests be conducted?",
+        "reference_answer": "Quarterly.",
+        "source_ids": [
+            "SYN-06"
+        ],
+        "source_sections": [
+            "SYN-06::TESTING AND SECURITY"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-20",
+        "question": "Where must employees submit software installation requests?",
+        "reference_answer": "Through the IT service portal.",
+        "source_ids": [
+            "SYN-07"
+        ],
+        "source_sections": [
+            "SYN-07::SOFTWARE REQUESTS"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-21",
+        "question": "Within how many working days should standard installation requests be reviewed?",
+        "reference_answer": "Within 2 working days.",
+        "source_ids": [
+            "SYN-07"
+        ],
+        "source_sections": [
+            "SYN-07::SOFTWARE REQUESTS"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-22",
+        "question": "Who must approve emergency software installation?",
+        "reference_answer": "The IT Manager.",
+        "source_ids": [
+            "SYN-07"
+        ],
+        "source_sections": [
+            "SYN-07::EXCEPTIONS"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-23",
+        "question": "How should malware infections be reported?",
+        "reference_answer": "They must be reported immediately.",
+        "source_ids": [
+            "SYN-08"
+        ],
+        "source_sections": [
+            "SYN-08::INCIDENT IDENTIFICATION"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-24",
+        "question": "Within how many minutes must critical incidents be acknowledged?",
+        "reference_answer": "Within 30 minutes.",
+        "source_ids": [
+            "SYN-08"
+        ],
+        "source_sections": [
+            "SYN-08::INCIDENT REPORTING"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-25",
+        "question": "Can employees independently investigate suspected security incidents?",
+        "reference_answer": "No. Employees must not independently investigate suspected security incidents.",
+        "source_ids": [
+            "SYN-08"
+        ],
+        "source_sections": [
+            "SYN-08::RESPONSE AND RECOVERY"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-26",
+        "question": "For what purpose may personal information be collected?",
+        "reference_answer": "Only for approved business purposes.",
+        "source_ids": [
+            "SYN-09"
+        ],
+        "source_sections": [
+            "SYN-09::DATA COLLECTION"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-27",
+        "question": "What protection is required when transferring sensitive information?",
+        "reference_answer": "Sensitive information must be encrypted during approved transfers.",
+        "source_ids": [
+            "SYN-09"
+        ],
+        "source_sections": [
+            "SYN-09::DATA ACCESS AND SHARING"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-28",
+        "question": "Who must review reported data protection incidents?",
+        "reference_answer": "The Data Protection Officer.",
+        "source_ids": [
+            "SYN-09"
+        ],
+        "source_sections": [
+            "SYN-09::DATA RETENTION AND BREACHES"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-29",
+        "question": "Are personal expenses reimbursable?",
+        "reference_answer": "No. Personal expenses are not reimbursable.",
+        "source_ids": [
+            "SYN-10"
+        ],
+        "source_sections": [
+            "SYN-10::EXPENSE ELIGIBILITY"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-30",
+        "question": "Within how many calendar days must expense claims be submitted?",
+        "reference_answer": "Within 15 calendar days of the expense.",
+        "source_ids": [
+            "SYN-10"
+        ],
+        "source_sections": [
+            "SYN-10::SUBMISSION AND VERIFICATION"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-31",
+        "question": "What is the daily limit for local business travel expenses with supporting receipts?",
+        "reference_answer": "Up to ₹1,500 per day.",
+        "source_ids": [
+            "SYN-10"
+        ],
+        "source_sections": [
+            "SYN-10::ADDITIONAL CONDITIONS"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-32",
+        "question": "When must official travel receive manager approval?",
+        "reference_answer": "Before booking.",
+        "source_ids": [
+            "SYN-11"
+        ],
+        "source_sections": [
+            "SYN-11::TRAVEL APPROVAL"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-33",
+        "question": "Which class is the standard option for domestic air travel?",
+        "reference_answer": "Economy class.",
+        "source_ids": [
+            "SYN-11"
+        ],
+        "source_sections": [
+            "SYN-11::TRANSPORTATION"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-34",
+        "question": "What is the normal maximum domestic hotel accommodation cost per night?",
+        "reference_answer": "₹4,000 per night.",
+        "source_ids": [
+            "SYN-11"
+        ],
+        "source_sections": [
+            "SYN-11::ACCOMMODATION"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-35",
+        "question": "How frequently must department heads review budget utilization?",
+        "reference_answer": "Monthly.",
+        "source_ids": [
+            "SYN-12"
+        ],
+        "source_sections": [
+            "SYN-12::BUDGET MANAGEMENT"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-36",
+        "question": "Within how many working days must invoices be reviewed after receipt?",
+        "reference_answer": "Within 5 working days.",
+        "source_ids": [
+            "SYN-12"
+        ],
+        "source_sections": [
+            "SYN-12::INVOICE VERIFICATION"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-37",
+        "question": "What approval is required for payments above ₹1,00,000?",
+        "reference_answer": "Finance Head approval.",
+        "source_ids": [
+            "SYN-12"
+        ],
+        "source_sections": [
+            "SYN-12::PAYMENT PROCESSING"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-38",
+        "question": "Which platform must employees use to submit leave requests?",
+        "reference_answer": "The official HR portal.",
+        "source_ids": [
+            "SYN-01"
+        ],
+        "source_sections": [
+            "SYN-01::APPLICATION PROCEDURES"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "dev"
+    },
+    {
+        "qid": "DIRECT-39",
+        "question": "Where is smoking permitted?",
+        "reference_answer": "Only in designated areas.",
+        "source_ids": [
+            "SYN-02"
+        ],
+        "source_sections": [
+            "SYN-02::WORKPLACE RESPONSIBILITIES"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "DIRECT-40",
+        "question": "How frequently must managers review progress during a PIP?",
+        "reference_answer": "Every 15 days.",
+        "source_ids": [
+            "SYN-03"
+        ],
+        "source_sections": [
+            "SYN-03::PERFORMANCE IMPROVEMENT"
+        ],
+        "answerable": true,
+        "kind": "direct",
+        "split": "test"
+    },
+    {
+        "qid": "MULTI-01",
+        "question": "What are the annual casual and sick leave entitlements?",
+        "reference_answer": "12 casual leave days and 10 sick leave days per calendar year.",
+        "source_ids": [
+            "SYN-01"
+        ],
+        "source_sections": [
+            "SYN-01::LEAVE ENTITLEMENTS"
+        ],
+        "answerable": true,
+        "kind": "multi",
+        "split": "test"
+    },
+    {
+        "qid": "MULTI-02",
+        "question": "What performance score requires a PIP, and how long does the standard PIP last?",
+        "reference_answer": "A score below 60% requires a PIP, and the standard duration is 60 calendar days.",
+        "source_ids": [
+            "SYN-03"
+        ],
+        "source_sections": [
+            "SYN-03::PERFORMANCE RATINGS",
+            "SYN-03::PERFORMANCE IMPROVEMENT"
+        ],
+        "answerable": true,
+        "kind": "multi",
+        "split": "test"
+    },
+    {
+        "qid": "MULTI-03",
+        "question": "What are the standard working hours and the required daily working hours?",
+        "reference_answer": "Standard office hours are 9:00 AM to 6:00 PM, with 8 working hours required daily.",
+        "source_ids": [
+            "SYN-04"
+        ],
+        "source_sections": [
+            "SYN-04::WORKING HOURS"
+        ],
+        "answerable": true,
+        "kind": "multi",
+        "split": "test"
+    },
+    {
+        "qid": "MULTI-04",
+        "question": "What password requirements apply, and is multi-factor authentication mandatory for remote access?",
+        "reference_answer": "Passwords must contain at least 12 characters, including uppercase letters, lowercase letters, numbers and special characters. Multi-factor authentication is mandatory for remote access.",
+        "source_ids": [
+            "SYN-05"
+        ],
+        "source_sections": [
+            "SYN-05::PASSWORD SECURITY"
+        ],
+        "answerable": true,
+        "kind": "multi",
+        "split": "test"
+    },
+    {
+        "qid": "MULTI-05",
+        "question": "How often are critical business data backups performed, and how long are backup records retained?",
+        "reference_answer": "Critical business data is backed up daily, and backup records are retained for at least 90 days.",
+        "source_ids": [
+            "SYN-06"
+        ],
+        "source_sections": [
+            "SYN-06::BACKUP REQUIREMENTS"
+        ],
+        "answerable": true,
+        "kind": "multi",
+        "split": "test"
+    },
+    {
+        "qid": "MULTI-06",
+        "question": "How should an employee report a suspicious email, and what is the acknowledgement time for a critical incident?",
+        "reference_answer": "Suspicious emails must be reported to IT Security. Critical incidents must be acknowledged within 30 minutes.",
+        "source_ids": [
+            "SYN-08"
+        ],
+        "source_sections": [
+            "SYN-08::INCIDENT IDENTIFICATION",
+            "SYN-08::INCIDENT REPORTING"
+        ],
+        "answerable": true,
+        "kind": "multi",
+        "split": "test"
+    },
+    {
+        "qid": "MULTI-07",
+        "question": "What is the expense claim submission deadline, and how long are approved claims normally processed?",
+        "reference_answer": "Claims must be submitted within 15 calendar days of the expense. Approved claims are normally processed within 10 working days.",
+        "source_ids": [
+            "SYN-10"
+        ],
+        "source_sections": [
+            "SYN-10::SUBMISSION AND VERIFICATION"
+        ],
+        "answerable": true,
+        "kind": "multi",
+        "split": "test"
+    },
+    {
+        "qid": "MULTI-08",
+        "question": "What is the standard domestic hotel limit, and who approves accommodation above that limit?",
+        "reference_answer": "The normal limit is ₹4,000 per night. Accommodation above ₹4,000 requires department head approval.",
+        "source_ids": [
+            "SYN-11"
+        ],
+        "source_sections": [
+            "SYN-11::ACCOMMODATION"
+        ],
+        "answerable": true,
+        "kind": "multi",
+        "split": "test"
+    },
+    {
+        "qid": "UNKNOWN-01",
+        "question": "What is the company's annual employee bonus amount?",
+        "reference_answer": "The supplied documents do not specify this information.",
+        "source_ids": [],
+        "source_sections": [],
+        "answerable": false,
+        "kind": "unanswerable",
+        "split": "test"
+    },
+    {
+        "qid": "UNKNOWN-02",
+        "question": "How many employees currently work at Apex Technologies?",
+        "reference_answer": "The supplied documents do not specify this information.",
+        "source_ids": [],
+        "source_sections": [],
+        "answerable": false,
+        "kind": "unanswerable",
+        "split": "test"
+    },
+    {
+        "qid": "UNKNOWN-03",
+        "question": "What is the name of the company's Chief Executive Officer?",
+        "reference_answer": "The supplied documents do not specify this information.",
+        "source_ids": [],
+        "source_sections": [],
+        "answerable": false,
+        "kind": "unanswerable",
+        "split": "test"
+    },
+    {
+        "qid": "UNKNOWN-04",
+        "question": "What is the exact date of the next company-wide holiday?",
+        "reference_answer": "The supplied documents do not specify this information.",
+        "source_ids": [],
+        "source_sections": [],
+        "answerable": false,
+        "kind": "unanswerable",
+        "split": "test"
+    },
+    {
+        "qid": "UNKNOWN-05",
+        "question": "How many days of parental leave are provided?",
+        "reference_answer": "The supplied documents do not specify this information.",
+        "source_ids": [],
+        "source_sections": [],
+        "answerable": false,
+        "kind": "unanswerable",
+        "split": "test"
+    },
+    {
+        "qid": "UNKNOWN-06",
+        "question": "Which bank does Apex Technologies use for employee salary transfers?",
+        "reference_answer": "The supplied documents do not specify this information.",
+        "source_ids": [],
+        "source_sections": [],
+        "answerable": false,
+        "kind": "unanswerable",
+        "split": "test"
+    },
+    {
+        "qid": "UNKNOWN-07",
+        "question": "What is the company's annual revenue?",
+        "reference_answer": "The supplied documents do not specify this information.",
+        "source_ids": [],
+        "source_sections": [],
+        "answerable": false,
+        "kind": "unanswerable",
+        "split": "test"
+    },
+    {
+        "qid": "UNKNOWN-08",
+        "question": "What is the exact number of employees in the Finance department?",
+        "reference_answer": "The supplied documents do not specify this information.",
+        "source_ids": [],
+        "source_sections": [],
+        "answerable": false,
+        "kind": "unanswerable",
+        "split": "test"
+    }
+]

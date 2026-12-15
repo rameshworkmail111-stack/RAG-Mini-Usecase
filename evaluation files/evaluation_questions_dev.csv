@@ -1,0 +1,17 @@
+qid,question,reference_answer,source_ids,source_sections,answerable,kind,split
+DIRECT-01,How many casual leave days does an employee receive annually?,12 casual leave days per calendar year.,['SYN-01'],['SYN-01::LEAVE ENTITLEMENTS'],True,direct,dev
+DIRECT-02,How many earned leave days can be carried forward?,A maximum of 10 unused earned leave days.,['SYN-01'],['SYN-01::LEAVE ENTITLEMENTS'],True,direct,dev
+DIRECT-04,Is workplace harassment and bullying permitted?,No. Workplace harassment and bullying are prohibited.,['SYN-02'],['SYN-02::PROFESSIONAL BEHAVIOUR'],True,direct,dev
+DIRECT-05,What is the gift value limit requiring written approval?,"Gifts worth more than ₹5,000 require written approval.",['SYN-02'],['SYN-02::ETHICAL RESPONSIBILITIES'],True,direct,dev
+DIRECT-07,How many formal performance reviews are conducted annually?,Two formal performance reviews annually.,['SYN-03'],['SYN-03::PERFORMANCE EVALUATION'],True,direct,dev
+DIRECT-10,What are the standard office working hours?,9:00 AM to 6:00 PM.,['SYN-04'],['SYN-04::WORKING HOURS'],True,direct,dev
+DIRECT-13,What is the minimum password length?,At least 12 characters.,['SYN-05'],['SYN-05::PASSWORD SECURITY'],True,direct,dev
+DIRECT-17,How frequently must critical business data be backed up?,Daily.,['SYN-06'],['SYN-06::BACKUP REQUIREMENTS'],True,direct,dev
+DIRECT-18,What is the target recovery time for critical systems?,4 hours.,['SYN-06'],['SYN-06::RECOVERY PROCEDURES'],True,direct,dev
+DIRECT-20,Where must employees submit software installation requests?,Through the IT service portal.,['SYN-07'],['SYN-07::SOFTWARE REQUESTS'],True,direct,dev
+DIRECT-23,How should malware infections be reported?,They must be reported immediately.,['SYN-08'],['SYN-08::INCIDENT IDENTIFICATION'],True,direct,dev
+DIRECT-26,For what purpose may personal information be collected?,Only for approved business purposes.,['SYN-09'],['SYN-09::DATA COLLECTION'],True,direct,dev
+DIRECT-29,Are personal expenses reimbursable?,No. Personal expenses are not reimbursable.,['SYN-10'],['SYN-10::EXPENSE ELIGIBILITY'],True,direct,dev
+DIRECT-32,When must official travel receive manager approval?,Before booking.,['SYN-11'],['SYN-11::TRAVEL APPROVAL'],True,direct,dev
+DIRECT-35,How frequently must department heads review budget utilization?,Monthly.,['SYN-12'],['SYN-12::BUDGET MANAGEMENT'],True,direct,dev
+DIRECT-38,Which platform must employees use to submit leave requests?,The official HR portal.,['SYN-01'],['SYN-01::APPLICATION PROCEDURES'],True,direct,dev

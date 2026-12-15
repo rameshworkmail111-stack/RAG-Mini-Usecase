@@ -1,0 +1,41 @@
+qid,question,reference_answer,source_ids,source_sections,answerable,kind,split
+DIRECT-03,How far in advance must planned leave be requested?,At least 3 working days in advance.,['SYN-01'],['SYN-01::APPLICATION PROCEDURES'],True,direct,test
+DIRECT-06,Within how many working days should HR acknowledge formal complaints?,Within 2 working days.,['SYN-02'],['SYN-02::INVESTIGATION PROCEDURE'],True,direct,test
+DIRECT-08,What rating is assigned to a performance score of 90–100%?,Outstanding performance.,['SYN-03'],['SYN-03::PERFORMANCE RATINGS'],True,direct,test
+DIRECT-09,What is the standard duration of a Performance Improvement Plan?,60 calendar days.,['SYN-03'],['SYN-03::PERFORMANCE IMPROVEMENT'],True,direct,test
+DIRECT-11,Within how many working days must attendance corrections be requested?,Within 3 working days.,['SYN-04'],['SYN-04::ATTENDANCE RECORDING'],True,direct,test
+DIRECT-12,What happens after three late arrivals within one month?,A discussion with the manager is required.,['SYN-04'],['SYN-04::LATE ARRIVAL AND ABSENCE'],True,direct,test
+DIRECT-14,How many previous passwords must employees avoid reusing?,The previous 5 passwords.,['SYN-05'],['SYN-05::PASSWORD SECURITY'],True,direct,test
+DIRECT-15,What are the four company information classification categories?,"Public, Internal, Confidential and Restricted.",['SYN-05'],['SYN-05::INFORMATION CLASSIFICATION'],True,direct,test
+DIRECT-16,Who must approve temporary access to restricted information?,The Information Security Manager must provide written approval.,['SYN-05'],['SYN-05::ACCESS AND MONITORING'],True,direct,test
+DIRECT-19,How frequently must backup restoration tests be conducted?,Quarterly.,['SYN-06'],['SYN-06::TESTING AND SECURITY'],True,direct,test
+DIRECT-21,Within how many working days should standard installation requests be reviewed?,Within 2 working days.,['SYN-07'],['SYN-07::SOFTWARE REQUESTS'],True,direct,test
+DIRECT-22,Who must approve emergency software installation?,The IT Manager.,['SYN-07'],['SYN-07::EXCEPTIONS'],True,direct,test
+DIRECT-24,Within how many minutes must critical incidents be acknowledged?,Within 30 minutes.,['SYN-08'],['SYN-08::INCIDENT REPORTING'],True,direct,test
+DIRECT-25,Can employees independently investigate suspected security incidents?,No. Employees must not independently investigate suspected security incidents.,['SYN-08'],['SYN-08::RESPONSE AND RECOVERY'],True,direct,test
+DIRECT-27,What protection is required when transferring sensitive information?,Sensitive information must be encrypted during approved transfers.,['SYN-09'],['SYN-09::DATA ACCESS AND SHARING'],True,direct,test
+DIRECT-28,Who must review reported data protection incidents?,The Data Protection Officer.,['SYN-09'],['SYN-09::DATA RETENTION AND BREACHES'],True,direct,test
+DIRECT-30,Within how many calendar days must expense claims be submitted?,Within 15 calendar days of the expense.,['SYN-10'],['SYN-10::SUBMISSION AND VERIFICATION'],True,direct,test
+DIRECT-31,What is the daily limit for local business travel expenses with supporting receipts?,"Up to ₹1,500 per day.",['SYN-10'],['SYN-10::ADDITIONAL CONDITIONS'],True,direct,test
+DIRECT-33,Which class is the standard option for domestic air travel?,Economy class.,['SYN-11'],['SYN-11::TRANSPORTATION'],True,direct,test
+DIRECT-34,What is the normal maximum domestic hotel accommodation cost per night?,"₹4,000 per night.",['SYN-11'],['SYN-11::ACCOMMODATION'],True,direct,test
+DIRECT-36,Within how many working days must invoices be reviewed after receipt?,Within 5 working days.,['SYN-12'],['SYN-12::INVOICE VERIFICATION'],True,direct,test
+DIRECT-37,"What approval is required for payments above ₹1,00,000?",Finance Head approval.,['SYN-12'],['SYN-12::PAYMENT PROCESSING'],True,direct,test
+DIRECT-39,Where is smoking permitted?,Only in designated areas.,['SYN-02'],['SYN-02::WORKPLACE RESPONSIBILITIES'],True,direct,test
+DIRECT-40,How frequently must managers review progress during a PIP?,Every 15 days.,['SYN-03'],['SYN-03::PERFORMANCE IMPROVEMENT'],True,direct,test
+MULTI-01,What are the annual casual and sick leave entitlements?,12 casual leave days and 10 sick leave days per calendar year.,['SYN-01'],['SYN-01::LEAVE ENTITLEMENTS'],True,multi,test
+MULTI-02,"What performance score requires a PIP, and how long does the standard PIP last?","A score below 60% requires a PIP, and the standard duration is 60 calendar days.",['SYN-03'],"['SYN-03::PERFORMANCE RATINGS', 'SYN-03::PERFORMANCE IMPROVEMENT']",True,multi,test
+MULTI-03,What are the standard working hours and the required daily working hours?,"Standard office hours are 9:00 AM to 6:00 PM, with 8 working hours required daily.",['SYN-04'],['SYN-04::WORKING HOURS'],True,multi,test
+MULTI-04,"What password requirements apply, and is multi-factor authentication mandatory for remote access?","Passwords must contain at least 12 characters, including uppercase letters, lowercase letters, numbers and special characters. Multi-factor authentication is mandatory for remote access.",['SYN-05'],['SYN-05::PASSWORD SECURITY'],True,multi,test
+MULTI-05,"How often are critical business data backups performed, and how long are backup records retained?","Critical business data is backed up daily, and backup records are retained for at least 90 days.",['SYN-06'],['SYN-06::BACKUP REQUIREMENTS'],True,multi,test
+MULTI-06,"How should an employee report a suspicious email, and what is the acknowledgement time for a critical incident?",Suspicious emails must be reported to IT Security. Critical incidents must be acknowledged within 30 minutes.,['SYN-08'],"['SYN-08::INCIDENT IDENTIFICATION', 'SYN-08::INCIDENT REPORTING']",True,multi,test
+MULTI-07,"What is the expense claim submission deadline, and how long are approved claims normally processed?",Claims must be submitted within 15 calendar days of the expense. Approved claims are normally processed within 10 working days.,['SYN-10'],['SYN-10::SUBMISSION AND VERIFICATION'],True,multi,test
+MULTI-08,"What is the standard domestic hotel limit, and who approves accommodation above that limit?","The normal limit is ₹4,000 per night. Accommodation above ₹4,000 requires department head approval.",['SYN-11'],['SYN-11::ACCOMMODATION'],True,multi,test
+UNKNOWN-01,What is the company's annual employee bonus amount?,The supplied documents do not specify this information.,[],[],False,unanswerable,test
+UNKNOWN-02,How many employees currently work at Apex Technologies?,The supplied documents do not specify this information.,[],[],False,unanswerable,test
+UNKNOWN-03,What is the name of the company's Chief Executive Officer?,The supplied documents do not specify this information.,[],[],False,unanswerable,test
+UNKNOWN-04,What is the exact date of the next company-wide holiday?,The supplied documents do not specify this information.,[],[],False,unanswerable,test
+UNKNOWN-05,How many days of parental leave are provided?,The supplied documents do not specify this information.,[],[],False,unanswerable,test
+UNKNOWN-06,Which bank does Apex Technologies use for employee salary transfers?,The supplied documents do not specify this information.,[],[],False,unanswerable,test
+UNKNOWN-07,What is the company's annual revenue?,The supplied documents do not specify this information.,[],[],False,unanswerable,test
+UNKNOWN-08,What is the exact number of employees in the Finance department?,The supplied documents do not specify this information.,[],[],False,unanswerable,test
